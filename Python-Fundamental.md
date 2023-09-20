@@ -1,9 +1,9 @@
 # Bahasa Pemrograman Python
 
-## 1.1 Definisi Pemrograman
+## 2.1 Definisi Pemrograman
 Pemograman didefinisikan sebagai proses yang lengkap, dimulai dari menulis kode pemograman, menguji sebuah kode program, hingga dapat memperbaiki debug yang muncul pada saat pemograman, serta memelihara kode pemograman yang telah dibagun melalui sebuah system update software. Tujuan utama dari pemograman yaitu untuk membuat sebuah program atau arahan dari user yang bisa dicerna oleh komputer, sehingga perangkat komputer dapat melakukan sebuah perhitungan serta menyelesaikan pekerjaan lain sesuai apa yang diinginkan oleh user. Biasanya untuk melakukan aktivitas pemograman atau coding ini, kita akan dituntut untuk mempunyai keterampilan yang kuat dan mendalam untuk menguasai bidang-bidang tertentu, seperti menguasai bahsa pemograman, algoritma, pengetahuan matematika seta logika. Hal itulah yang harus anda kuasai dan menyimbangkan pengetahuan tersebut dalam benak dan diri anda terlebih dahulu untuk mempelajari bahasa pemrograman komputer.
 
-## 1.2 Bahasa Pemrograman Python
+## 2.2 Bahasa Pemrograman Python
 ![image](https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/7781d26e-8c01-454d-aae7-24d8a6ba7624)
 
 **Python** adalah bahasa pemrograman tingkat tinggi yang serbaguna dan mudah dipelajari. Itu diciptakan oleh Guido van Rossum dan pertama kali dirilis pada tahun 1991. Python dikenal dengan sintaksis yang bersih dan mudah dipahami, yang menjadikannya salah satu bahasa pemrograman yang populer dalam berbagai bidang, termasuk pengembangan perangkat lunak, pengembangan web, ilmu data, kecerdasan buatan, pemrograman jaringan, dan banyak lagi.
