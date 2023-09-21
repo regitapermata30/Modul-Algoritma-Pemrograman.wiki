@@ -104,6 +104,8 @@ Diskon diberikan kepada member atau jumlah pembelian lebih dari Rp. 500.000:
 ```
 member == true or pembelian > 500000
 ```
+Operator perbandingan dalam suatu kasus sederhana:
+
 
 | Keterangan                                                    | Ekspresi Boolean           |
 |---------------------------------------------------------------|-----------------------------|
