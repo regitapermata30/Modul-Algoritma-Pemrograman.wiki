@@ -69,9 +69,22 @@ else:
 Percabangan adalah alat penting dalam pemrograman untuk membuat keputusan dan mengontrol alur eksekusi program Anda berdasarkan kondisi-kondisi tertentu.
 
 
-Operator-Operator Perbandingan:
+### Bolean Expression dan Logical Operator
+Perhatikan kasus berikut: Voucher diskon 30% dapat dipakai jika minimum pembelian anda adalah Rp. 100.000. Minimum pembelian adalah syarat yang harus dipenuhi untuk mendapatkan diskon. Minimum pembelian tersebut dapat dinyatakan dalam Python sebagai berikut:
 
-<img width="397" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/71a95dc2-f970-4e46-854d-f0acb0e74c2c">
+```pembelian >= 100000```
 
+Bentuk tersebut dinamakan sebagai boolean expression, karena hasilnya hanya ada dua kemungkinan, yaitu True atau False, tergantung dari variabel pembelian. 
 
+Operator perbandingan:
 
+| Operator   | Keterangan                              |
+|------------|----------------------------------------|
+| x == y     | Apakah x sama dengan y?                |
+| x != y     | Apakah x tidak sama dengan y?          |
+| x > y      | Apakah x lebih besar dari y?           |
+| x >= y     | Apakah x lebih besar atau sama dengan y? |
+| x < y      | Apakah x lebih kecil dari y?           |
+| x <= y     | Apakah x lebih kecil atau sama dengan y? |
+| x is y     | Apakah x sama dengan y?                |
+| x is not y | Apakah x tidak sama dengan y?          |
