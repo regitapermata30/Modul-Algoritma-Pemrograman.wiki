@@ -88,3 +88,38 @@ Operator perbandingan:
 | x <= y     | Apakah x lebih kecil atau sama dengan y? |
 | x is y     | Apakah x sama dengan y?                |
 | x is not y | Apakah x tidak sama dengan y?          |
+
+
+Anda harus bisa menyusun bentuk boolean expression dan memilih operator yang tepat sesuai dengan permasalahan yang dihadapi. Beberapa hal yang perlu anda perhatikan saat menyusun bentuk boolean expression:
+• Bentuk boolean expression pasti hasilnya hanya ada dua, yaitu True atau False.
+• Perhatikan kata-kata khusus seperti minimum, maksimum, tidak lebih dari, tidak kurang
+dari, tidak sama, tidak berbeda.
+• Perhatikan dengan seksama dan tentukan variabel yang perlu dibandingkan dengan benar
+sesuai dengan permasalahan.
+Beberapa contoh permasalahan dan bentuk boolean expression-nya dapat dilihat pada Tabel dibawah ini. Beberapa boolean expression dapat digabungkan dengan menggunakan logical operator. Logical operator pada Python adalah and, or dan not. Sebagai contoh, misalnya wahana Rollercoaster hanya dapat dinaiki oleh penumpang dengan usia minimal 10 tahun dan tinggi badan minimal 110 cm. Kedua persyaratan tersebut dapat dinyatakan dalam bentuk sebagai berikut:
+```
+usia >= 10 and tinggi >= 110
+```
+Diskon diberikan kepada member atau jumlah pembelian lebih dari Rp. 500.000:
+```
+member == true or pembelian > 500000
+```
+
+Contoh masalah Boolean expression
+Untuk lulus dibutuhkan IPK minimum 2.25 ipk >= 2.25
+Golden Button hanya diberikan untuk Youtuber dengan
+subscriber lebih dari 1 juta
+subscriber > 1000000
+Pengendara dengan kecepatan lebih dari 90 km/jam akan
+mendapatkan tilang
+kecepatan > 90
+Wahana Rollercoaster hanya bisa dinaiki oleh mereka yang
+tinggi badannya lebih dari 110 cm
+tinggi > 110
+Nilai ujian Hanna adalah 75 sedangkan Robby mendapatkan
+nilai 75. Apakah nilai keduanya sama?
+hanna is robby
+Junaedi memiliki 10 sepatu, Ricky punya 15 sepatu dan
+Arnold punya 20 sepatu. Apakah gabungan sepatu Junaedi
+dan Ricky lebih banyak dari sepatu milik Arnold?
+junaedi + ricky > arnold
