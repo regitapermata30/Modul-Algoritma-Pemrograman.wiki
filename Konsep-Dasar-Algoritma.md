@@ -200,3 +200,68 @@ alternatif yang tersedia.
 3) Pengulangan
 Salah satu kelebihan komputer adalah kemampuannya untuk melakukan melakukan pekerjaan yang sama berulang kali tanpa mengenal lelah. Struktur pengulangan disebut kalang (loop), dan bagian algoritma yang diulang (aksi) dinamakan badan kalang (loop body).
 
+
+##1.3 Tutorial Flowchart dengan Flowgarithm
+
+![image](https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/507401d6-3bc6-4821-b4de-55ddafe7a093)
+
+Flowgorithm adalah alat perangkat lunak yang digunakan untuk membuat flowchart dengan mudah. Berikut adalah tutorial singkat tentang cara membuat flowchart dengan Flowgorithm:
+
+1. **Unduh dan Instal Flowgorithm**:
+   - Pertama, unduh dan instal perangkat lunak Flowgorithm dari situs web resminya (https://www.flowgorithm.org/).
+
+<img width="960" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/0fa787fd-307c-4fe5-94b4-c3fc81f4a8d5">
+
+   
+2. **Buka Flowgorithm**:
+   - Setelah instalasi selesai, buka aplikasi Flowgorithm.
+
+<img width="594" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/13ef0fb1-dec8-4f0d-8de1-d72521d8e29b">
+
+3. **Buat Program Baru**:
+   - Pilih "File" dan kemudian "New" untuk membuat program flowchart baru.
+<img width="667" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/e33ea31b-568e-48ca-b85f-8d3d3e59c5b5">
+
+Contoh misalkan ingin membuat program sederhana untuk menentukan luas lingakarn dengan flowchart sebagai berikut:
+
+![image](https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/9ad83c80-7ddd-4c05-a853-eb992c9b3556)
+
+**Membuat Flowchart dengan Flowgorithm**:
+Untuk membuat Flowchart, langkah pertama yang harus kita lakukan adalah meng-klik tanda panah yang ada di antara simbol MAIN dan simbol END. Setelah itu, akan muncul menu seperti di bawah ini:
+
+<img width="670" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/d68c225a-b7e2-4dcf-b917-d37ead20b23b">
+
+**Deklarasikan dulu variabel yang dibutuhkan**
+
+Variabel adalah suatu nama yang diberikan kepada area penyimpanan di komputer kita yang mana area penyimpanan ini dapat dimanipulasi oleh program yang kita buat.
+
+Variabel dari program luas lingkaran adalah 
+```luas, diameter, dan inisiasi phi (3.14)```
+
+<img width="579" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/048fe4f4-bf1a-449e-9f47-18c85389f429">
+
+Kemudian, Klik OK. Flowchart kita akan terlihat seperti ini sekarang:
+
+<img width="589" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/cbc11683-a46f-4beb-b97f-782a1ee1d2e4">
+
+
+**Assigning Variable Value**
+
+Sekarang kita sudah berhasil membuat beberapa variabel di Flowgorithm. Akan tetapi, variabel yang kita buat belum memiliki nilai*(value)* di dalamnya. Lalu, bagaimana caranya agar kita bisa membuat variabel-variabel tersebut memiliki nilai? Kita bisa menggunakan simbol “Assign” untuk mengisikan nilai ke dalam variabel yang kita miliki.
+
+<img width="585" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/619a1b3d-7b5c-481c-8e8a-84b9b0fa5198">
+
+diisi nilai untuk bisa run flowchart:
+
+<img width="560" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/8141322d-35be-437b-80a1-a934c70d9d6f">
+
+
+<img width="585" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/2adb61de-d170-49df-8842-465307d72524">
+
+selanjutnya ditambahkan assign phi, dan ditambahkan assign luas lingkaran:
+
+
+Flowchart sudah benar:
+
+<img width="583" alt="image" src="https://github.com/regitapermata30/Modul-Algoritma-Pemrograman/assets/46920825/5c3d94e0-e7f7-4020-b0a8-a2212540b7de">
+
