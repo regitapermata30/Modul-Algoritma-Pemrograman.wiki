@@ -105,21 +105,11 @@ Diskon diberikan kepada member atau jumlah pembelian lebih dari Rp. 500.000:
 member == true or pembelian > 500000
 ```
 
-Contoh masalah Boolean expression
-Untuk lulus dibutuhkan IPK minimum 2.25 ipk >= 2.25
-Golden Button hanya diberikan untuk Youtuber dengan
-subscriber lebih dari 1 juta
-subscriber > 1000000
-Pengendara dengan kecepatan lebih dari 90 km/jam akan
-mendapatkan tilang
-kecepatan > 90
-Wahana Rollercoaster hanya bisa dinaiki oleh mereka yang
-tinggi badannya lebih dari 110 cm
-tinggi > 110
-Nilai ujian Hanna adalah 75 sedangkan Robby mendapatkan
-nilai 75. Apakah nilai keduanya sama?
-hanna is robby
-Junaedi memiliki 10 sepatu, Ricky punya 15 sepatu dan
-Arnold punya 20 sepatu. Apakah gabungan sepatu Junaedi
-dan Ricky lebih banyak dari sepatu milik Arnold?
-junaedi + ricky > arnold
+| Keterangan                                                    | Ekspresi Boolean           |
+|---------------------------------------------------------------|-----------------------------|
+| Untuk lulus dibutuhkan IPK minimum 2.25                       | `ipk >= 2.25`              |
+| Golden Button hanya diberikan untuk Youtuber dengan subscriber lebih dari 1 juta | `subscriber > 1000000`     |
+| Pengendara dengan kecepatan lebih dari 90 km/jam akan mendapatkan tilang | `kecepatan > 90`           |
+| Wahana Rollercoaster hanya bisa dinaiki oleh mereka yang tinggi badannya lebih dari 110 cm | `tinggi > 110`             |
+| Nilai ujian Hanna adalah 75 sedangkan Robby mendapatkan nilai 75. Apakah nilai keduanya sama? | `hanna is robby`       |
+| Junaedi memiliki 10 sepatu, Ricky punya 15 sepatu dan Arnold punya 20 sepatu. Apakah gabungan sepatu Junaedi dan Ricky lebih banyak dari sepatu milik Arnold? | `junaedi + ricky > arnold` |
