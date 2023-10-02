@@ -83,39 +83,175 @@ tinggi = 1.70
 Komentar dalam Python diawali dengan tanda pagar (#). Komentar tidak akan diinterpretasikan oleh Python dan hanya akan ditampilkan sebagai teks.
 
 ### Operators
-Operators adalah simbol yang digunakan untuk melakukan operasi pada data. Python memiliki berbagai jenis operators, seperti arithmetic operators, comparison operators, logical operators, dan assignment operators.
+Operators adalah simbol yang digunakan untuk melakukan operasi pada data. Python memiliki berbagai jenis operators, yaitu:
+1. operator aritmatika
+2. operator relasi
+3. operator penugasan
+4. operator logika
+5. operator keanggotaan
+6. operator identitas
+7. operator bitwise
 
-Contoh Kode Python:
+#### Operator Aritmatika
+Operator aritmatika digunakan untuk melakukan operasi matematika pada data. Operator aritmatika yang tersedia di Python meliputi:
 
+| Operator | Keterangan        |
+|----------|-------------------|
+| +        | Penjumlahan       |
+| -        | Pengurangan       |
+| *        | Perkalian         |
+| /        | Pembagian         |
+| **       | Perpangkatan      |
+| %        | Sisa bagi         |
+| //       | Pembagian bulat  |
+
+Contoh kode:
 ```python
 a = 10
 b = 20
 
-# Operator aritmatika
-c = a + b
-d = a - b
-e = a * b
-f = a / b
-
-# Operator perbandingan
-g = a == b
-h = a != b
-i = a >= b
-j = a <= b
-
-# Operator logika
-k = a and b
-l = a or b
-m = not a
-
-# Operator penugasan
-n = a
-o = a + 1
+c = a + b  # c = 30
+d = a - b  # d = -10
+e = a * b  # e = 200
+f = a / b  # f = 0.5
+g = a ** b # g = 100000000000
+h = a % b  # h = 0
+i = a // b # i = 0
 ```
-* Operator aritmatika digunakan untuk melakukan operasi matematika pada data.
-* Operator perbandingan digunakan untuk membandingkan dua nilai.
-* Operator logika digunakan untuk menggabungkan dua atau lebih pernyataan logika.
-* Operator penugasan digunakan untuk menyimpan nilai ke dalam variable.
+
+#### Operator Relasi
+Operator relasi digunakan untuk membandingkan dua nilai. Operator relasi yang tersedia di Python meliputi:
+
+| Operator | Keterangan                   |
+|----------|------------------------------|
+| ==       | Sama dengan                  |
+| !=       | Tidak sama dengan            |
+| >        | Lebih dari                   |
+| <        | Kurang dari                  |
+| >=       | Lebih dari atau sama dengan  |
+| <=       | Kurang dari atau sama dengan |
+
+Contoh kode:
+```python
+a = 10
+b = 20
+
+c = a == b  # c = False
+d = a != b  # d = True
+e = a > b   # e = False
+f = a < b   # f = True
+g = a >= b  # g = False
+h = a <= b  # h = True
+```
+
+#### Operator Penugasan
+Operator penugasan digunakan untuk menyimpan nilai ke dalam variabel. Operator penugasan yang tersedia di Python meliputi:
+
+| Operator | Keterangan                       |
+|----------|----------------------------------|
+| =        | Penugasan sederhana              |
+| +=	   | Penugasan dengan penjumlahan     |
+| -=       | Penugasan dengan pengurangan     |
+| *=	   | Penugasan dengan perkalian       |
+| /=	   | Penugasan dengan pembagian       |
+| **=	   | Penugasan dengan perpangkatan    |
+| %=	   | Penugasan dengan sisa bagi       |
+| //=	   | Penugasan dengan pembagian bulat |
+
+Contoh kode:
+```python
+a = 10
+
+a = a + 1   # a = 11
+a += 1      # a = 12
+a -= 1      # a = 11
+a *= 2      # a = 22
+a /= 2      # a = 11.0
+a **= 2     # a = 121.0
+a %= 2      # a = 1.0
+a //= 2     # a = 0.0
+```
+
+#### Operator Logika
+Operator logika digunakan untuk menggabungkan dua atau lebih pernyataan logika. Operator logika yang tersedia di Python meliputi:
+
+| Operator | Keterangan |
+|----------|------------|
+| and      | Dan        |
+| or       | Atau       |
+| not      | Bukan      |
+
+Contoh kode:
+```python
+a = True
+b = False
+
+c = a and b  # c = False
+d = a or b   # d = True
+e = not a    # e = False
+```
+
+#### Operator Keanggotaan
+Operator keanggotaan digunakan untuk memeriksa apakah suatu nilai termasuk dalam sebuah kumpulan data. Operator keanggotaan yang tersedia di Python meliputi:
+
+| Operator | Keterangan |
+|----------|------------|
+| in       | Ada        |
+| not in   | Tidak ada  |
+
+Contoh kode:
+```python
+angka = [1, 2, 3, 4, 5]
+
+c = 1 in angka    # c = True
+d = 6 in angka    # d = False
+e = 1 not in angka # e = False
+f = 6 not in angka # f = True
+```
+
+#### Operator Identitas
+Operator identitas digunakan untuk memeriksa apakah dua variabel merujuk ke objek yang sama. Operator identitas yang tersedia di Python meliputi:
+
+| Operator | Keterangan |
+|----------|------------|
+| is       | Sama       |
+| is not   | Tidak sama |
+
+Contoh kode:
+```python
+a = 10
+b = 10
+
+c = a is b      # c = True
+d = a is not b  # d = False
+e = a = b       # a = b = 10
+f = a is b      # f = True
+```
+
+#### Operator Bitwise
+Operator bitwise digunakan untuk melakukan operasi logika pada bit-bit data. Operator bitwise yang tersedia di Python meliputi:
+
+| Operator | Keterangan  |
+|----------|-------------|
+| &        | AND         |
+| |        | OR          |
+| ^        | XOR         |
+| ~        | NOT         |
+| <<       | Left shift  |
+| >>       | Right shift |
+
+Contoh kode:
+```python
+a = 10
+b = 20
+
+c = a & b   # c = 0
+d = a | b   # d = 30
+e = a ^ b   # e = 30
+f = ~a      # f = -11
+g = a << 2  # g = 40
+h = b >> 2  # h = 5
+```
 
 ### Input Output
 Input output adalah proses memasukkan data ke dalam program dan mengeluarkan data dari program. Python memiliki berbagai cara untuk melakukan input output, seperti menggunakan fungsi input() dan print().
