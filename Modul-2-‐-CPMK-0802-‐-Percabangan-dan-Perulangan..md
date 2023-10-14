@@ -7,6 +7,9 @@ Setelah menyelesaikan bab ini, peserta didik diharapkan dapat:
 3. Mengetahui cara menghitung luas segitiga dengan menggunakan percabangan.
 4. Memahami pernyataan `if` bertingkat dan pernyataan `if` bersarang.
 5. Melakukan latihan soal untuk menguji pemahaman mereka tentang perintah percabangan dalam Python.
+6. Memahami cara kerja perintah for dan while dalam Python.
+7. Menggunakan perintah break dan continue untuk mengendalikan aliran program.
+8. Menyelesaikan latihan soal looping atau perulangan.
 
 ## Materi
 
@@ -165,3 +168,66 @@ Latihan soal diberikan untuk menguji pemahaman peserta tentang materi perintah p
 5. Buatlah program yang meminta pengguna memasukkan sebuah tahun, dan mencetak pesan "Tahun kabisat" jika tahun tersebut adalah tahun kabisat atau mencetak pesan "Bukan tahun kabisat" jika bukan tahun kabisat.
 6. Buat program Python untuk menentukan jenis segitiga berdasarkan panjang sisi-sisinya. Jika ketiga sisi sama panjang, segitiga adalah segitiga sama sisi. Jika dua sisi sama panjang, segitiga adalah segitiga sama kaki. Jika tidak ada sisi yang sama panjang, segitiga adalah segitiga sembarang.
 7. Buat program Python untuk menentukan kategori berat badan berdasarkan indeks massa tubuh (BMI) pengguna. Jika BMI kurang dari 18.5, kategori adalah "Kurus". Jika BMI antara 18.5 dan 24.9, kategori adalah "Normal". Jika BMI antara 25 dan 29.9, kategori adalah "Gemuk". Jika BMI 30 atau lebih, kategori adalah "Obesitas".
+
+### Perintah for
+Perintah for digunakan untuk mengulangi blok kode tertentu sejumlah kali. Blok kode tersebut akan dieksekusi sebanyak jumlah elemen dalam iterable.
+
+```python
+for i in range(1, 11):
+    print(i)
+```
+Penjelasan:
+1. Baris pertama kode akan menginisialisasi variabel i dengan nilai 1.
+2. Baris kedua kode akan memeriksa apakah nilai i kurang dari atau sama dengan 10. Jika ya, maka blok kode di dalam loop akan dieksekusi.
+3. Baris ketiga kode akan mencetak nilai i ke layar.
+4. Baris keempat kode akan menambah nilai i sebesar 1.
+5. Proses ini akan berulang hingga nilai i sama dengan atau lebih besar dari 10.
+
+### perintah while
+Perintah while digunakan untuk mengulangi blok kode tertentu selama kondisi tertentu terpenuhi.
+
+```python
+i = 1
+while i <= 10:
+    print(i)
+    i += 1
+```
+Penjelasan:
+1. Baris pertama kode akan menginisialisasi variabel i dengan nilai 1.
+2. Baris kedua kode akan memeriksa apakah nilai i kurang dari atau sama dengan 10. Jika ya, maka blok kode di dalam loop akan dieksekusi.
+3. Baris ketiga kode akan mencetak nilai i ke layar.
+4. Baris keempat kode akan menambah nilai i sebesar 1.
+5. Baris kelima kode akan kembali ke baris kedua untuk memeriksa kondisi.
+
+### Perintah break
+Perintah break digunakan untuk menghentikan eksekusi loop saat ini.
+
+```python
+for i in range(1, 11):
+    if i == 5:
+        break
+    print(i)
+```
+Penjelasan:
+1. Baris pertama kode akan menginisialisasi variabel i dengan nilai 1.
+2. Baris kedua kode akan memeriksa apakah nilai i sama dengan 5. Jika ya, maka perintah break akan dieksekusi.
+3. Perintah break akan menghentikan eksekusi loop dan melanjutkan ke baris kode berikutnya.
+
+### Perintah continue
+Perintah continue digunakan untuk menghentikan eksekusi blok kode saat ini, tetapi melanjutkan ke iterasi berikutnya.
+
+```python
+for i in range(1, 11):
+    if i % 2 == 0:
+        continue
+    print(i)
+```
+Penjelasan:
+1. Baris pertama kode akan menginisialisasi variabel i dengan nilai 1.
+2. Baris kedua kode akan memeriksa apakah nilai i habis dibagi 2. Jika ya, maka perintah continue akan dieksekusi.
+3. Perintah continue akan menghentikan eksekusi blok kode saat ini dan melanjutkan ke iterasi berikutnya.
+
+### Latihan Soal
+1. Buatlah program yang mencetak angka ganjil dari 1 hingga 100.
+2. Buatlah program yang mencetak angka prima dari 1 hingga 100.
+3. Buatlah program yang mencetak angka fibonacci dari 1 hingga 100.
