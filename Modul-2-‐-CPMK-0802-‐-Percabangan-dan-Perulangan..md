@@ -173,31 +173,25 @@ Latihan soal diberikan untuk menguji pemahaman peserta tentang materi perintah p
 Perintah for digunakan untuk mengulangi blok kode tertentu sejumlah kali. Blok kode tersebut akan dieksekusi sebanyak jumlah elemen dalam iterable.
 
 ```python
-for i in range(1, 11):
-    print(i)
+for i in range(1, 25):
+    print("Goku memukul Luffy untuk yg ke", i, "kalinya")
 ```
-Penjelasan:
-1. Baris pertama kode akan menginisialisasi variabel i dengan nilai 1.
-2. Baris kedua kode akan memeriksa apakah nilai i kurang dari atau sama dengan 10. Jika ya, maka blok kode di dalam loop akan dieksekusi.
-3. Baris ketiga kode akan mencetak nilai i ke layar.
-4. Baris keempat kode akan menambah nilai i sebesar 1.
-5. Proses ini akan berulang hingga nilai i sama dengan atau lebih besar dari 10.
 
 ### perintah while
 Perintah while digunakan untuk mengulangi blok kode tertentu selama kondisi tertentu terpenuhi.
 
 ```python
-i = 1
-while i <= 10:
-    print(i)
-    i += 1
+luffy = "sadar"
+while luffy != "pingsan":
+    print("Goku memukul Luffy")
+    luffy = input()
 ```
+
 Penjelasan:
-1. Baris pertama kode akan menginisialisasi variabel i dengan nilai 1.
-2. Baris kedua kode akan memeriksa apakah nilai i kurang dari atau sama dengan 10. Jika ya, maka blok kode di dalam loop akan dieksekusi.
-3. Baris ketiga kode akan mencetak nilai i ke layar.
-4. Baris keempat kode akan menambah nilai i sebesar 1.
-5. Baris kelima kode akan kembali ke baris kedua untuk memeriksa kondisi.
+1. Baris pertama kode akan menginisialisasi variabel luffy dengan nilai string "sadar".
+2. Baris kedua kode akan memeriksa apakah variabel luffy tidak sama dengan "pingsan". Jika ya, maka blok kode di dalam loop akan dieksekusi.
+3. Baris ketiga kode akan mencetak "Goku memukul Luffy" ke layar.
+4. Baris keempat kode akan meminta inputan user sebagai nilai dari variabel luffy.
 
 ### Perintah break
 Perintah break digunakan untuk menghentikan eksekusi loop saat ini.
