@@ -52,6 +52,7 @@ hello()
 ```
 
 Output:
+
 `Hello, world!`
 
 ### Tipe Void
