@@ -67,8 +67,10 @@ def print_hello():
 
 print_hello()
 ```
+
 Output:
-`Hello, world!
+
+`Hello, world!`
 
 ### Fungsi Rekursif
 Fungsi rekursif adalah fungsi yang memanggil dirinya sendiri. Fungsi rekursif dapat digunakan untuk menyelesaikan masalah yang dapat dipecah menjadi masalah yang lebih kecil.
@@ -87,6 +89,7 @@ print(factorial(5))
 ```
 
 Output:
+
 `120`
 
 ### Latihan Soal
