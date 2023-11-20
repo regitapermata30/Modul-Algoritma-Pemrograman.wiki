@@ -99,7 +99,7 @@ Latihan soal diberikan untuk menguji pemahaman peserta tentang materi perintah p
 2. Definisikan fungsi `average()` yang menerima tiga bilangan dan mengembalikan rata-rata ketiga bilangan tersebut.
 3. Definisikan fungsi `fibo()` yang menerima bilangan positif N dan mengembalikan deret Fibonacci ke-N.
 
-Konsep PBO
+### Konsep PBO
 
 Pemrograman Berbasis Objek (PBO) adalah paradigma pemrograman yang menganggap bahwa perangkat lunak terdiri dari objek-objek yang saling berinteraksi. Objek-objek ini memiliki data dan perilakunya masing-masing.
 
