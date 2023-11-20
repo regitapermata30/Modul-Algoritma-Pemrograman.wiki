@@ -146,29 +146,38 @@ class Person:
 
 ### Contoh Class
 
-Berikut adalah contoh class `Person`:
+Berikut adalah contoh class `Sapi`:
 
 ```python
-class Person:
+class Sapi:
     # Atribut
-    name = ""
-    age = 0
+    nama = ""
+    jumlahKaki = 0
+    umur = 0
 
     # Method
-    def say_hello(self):
-        print("Hello, my name is", self.name)
+    def Makan(self):
+        print(self.name, "sedang makan.")
+
+    def Jalan(self):
+        print(self.name, ""sedang jalan.")
+
+    def Bobo(self):
+        print(self.name, "sedang bobo.")
 
 
 # Membuat objek
-person1 = Person()
-person2 = Person()
+sapiSaya = Sapi()
 
 # Mengisi atribut
-person1.name = "John Doe"
-person1.age = 20
+sapiSaya.nama = "Unyil"
+sapiSaya.umur = 10
+sapiSaya.jumlahKaki = 4
 
 # Memanggil method
-person1.say_hello()
+sapiSaya.Jalan()
+sapiSaya.Makan()
+sapiSaya.Bobo()
 ```
 
 ### Object
