@@ -160,7 +160,7 @@ class Sapi:
         print(self.name, "sedang makan.")
 
     def Jalan(self):
-        print(self.name, ""sedang jalan.")
+        print(self.name, "sedang jalan.")
 
     def Bobo(self):
         print(self.name, "sedang bobo.")
