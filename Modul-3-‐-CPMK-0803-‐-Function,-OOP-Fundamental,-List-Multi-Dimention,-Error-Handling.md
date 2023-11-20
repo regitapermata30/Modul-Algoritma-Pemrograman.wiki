@@ -98,3 +98,196 @@ Latihan soal diberikan untuk menguji pemahaman peserta tentang materi perintah p
 1. Definisikan fungsi `sum()` yang menerima dua bilangan dan mengembalikan jumlah kedua bilangan tersebut.
 2. Definisikan fungsi `average()` yang menerima tiga bilangan dan mengembalikan rata-rata ketiga bilangan tersebut.
 3. Definisikan fungsi `fibo()` yang menerima bilangan positif N dan mengembalikan deret Fibonacci ke-N.
+
+Konsep PBO
+
+Pemrograman Berbasis Objek (PBO) adalah paradigma pemrograman yang menganggap bahwa perangkat lunak terdiri dari objek-objek yang saling berinteraksi. Objek-objek ini memiliki data dan perilakunya masing-masing.
+
+### Kelebihan dan kekurangan PBO
+
+Kelebihan PBO antara lain:
+
+* Lebih mudah dipahami dan dikembangkan
+* Lebih mudah diuji
+* Lebih mudah dirawat
+
+Kekurangan PBO antara lain:
+
+* Lebih kompleks
+* Memerlukan waktu lebih lama untuk dipelajari
+
+### Konsep dasar PBO
+
+Konsep dasar PBO antara lain:
+
+* Objek: Suatu entitas yang memiliki data dan perilakunya masing-masing.
+* Class: Suatu template yang digunakan untuk membuat objek.
+* Atribut: Data yang dimiliki oleh objek.
+* Method: Perilaku yang dimiliki oleh objek.
+
+### Class
+
+Class adalah suatu template yang digunakan untuk membuat objek. Class memiliki atribut dan method.
+
+### Definisi Class
+
+Class didefinisikan dengan menggunakan kata kunci `class`. Berikut adalah contoh definisi class:
+
+```python
+class Person:
+    # Atribut
+    name = ""
+    age = 0
+
+    # Method
+    def say_hello(self):
+        print("Hello, my name is", self.name)
+```
+
+### Contoh Class
+
+Berikut adalah contoh class `Person`:
+
+```python
+class Person:
+    # Atribut
+    name = ""
+    age = 0
+
+    # Method
+    def say_hello(self):
+        print("Hello, my name is", self.name)
+
+
+# Membuat objek
+person1 = Person()
+person2 = Person()
+
+# Mengisi atribut
+person1.name = "John Doe"
+person1.age = 20
+
+# Memanggil method
+person1.say_hello()
+```
+
+### Object
+
+Object adalah suatu instance dari class. Object memiliki data dan perilaku yang sesuai dengan class-nya.
+
+### Pembuatan Object
+
+Object dibuat dengan menggunakan kata kunci `()`. Berikut adalah contoh pembuatan object:
+
+```python
+class Person:
+    # Atribut
+    name = ""
+    age = 0
+
+    # Method
+    def say_hello(self):
+        print("Hello, my name is", self.name)
+
+
+# Membuat objek
+person1 = Person()
+person2 = Person()
+```
+
+### Contoh Object
+
+Berikut adalah contoh object Person:
+
+```python
+class Person:
+    # Atribut
+    name = ""
+    age = 0
+
+    # Method
+    def say_hello(self):
+        print("Hello, my name is", self.name)
+
+
+# Membuat objek
+person1 = Person()
+person2 = Person()
+
+# Mengisi atribut
+person1.name = "John Doe"
+person1.age = 20
+
+# Memanggil method
+person1.say_hello()
+```
+
+### Access Identifiers
+
+Access identifiers adalah kata kunci yang digunakan untuk menentukan visibilitas atribut dan method. Access identifiers terdiri dari tiga jenis, yaitu:
+
+* Public: Atribut atau method dapat diakses dari mana saja.
+* Private: Atribut atau method hanya dapat diakses dari dalam class.
+* Protected: Atribut atau method hanya dapat diakses dari dalam class dan subclass.
+
+### Method Getter/Setter
+
+Method getter/setter adalah method yang digunakan untuk membaca atau menulis nilai atribut. Method getter disebut juga dengan property getter, sedangkan method setter disebut juga dengan property setter.
+
+### Pengertian Method Getter
+
+Method getter adalah method yang digunakan untuk membaca nilai atribut. Method getter memiliki nama yang sama dengan atribut yang diaksesnya.
+
+### Contoh Method Getter
+
+Berikut adalah contoh method getter:
+
+```python
+class Person:
+    # Atribut
+    name = ""
+    age = 0
+
+    # Method getter
+    def get_name(self):
+        return self.name
+
+
+# Membuat objek
+person1 = Person()
+person1.name = "John Doe"
+
+# Membaca nilai atribut
+print(person1.get_name())
+```
+
+### Manfaat Method Getter/Setter
+
+Method getter/setter memiliki beberapa manfaat, antara lain:
+
+* Menjaga integritas data: Method getter/setter dapat digunakan untuk memastikan bahwa nilai atribut hanya dapat diubah dengan cara yang benar.
+* Meningkatkan kejelasan kode: Penggunaan method getter/setter dapat membuat kode lebih mudah dibaca dan dipahami.
+* Meningkatkan fleksibilitas: Penggunaan method getter/setter dapat membuat kode lebih fleksibel untuk diperluas.
+
+### Encapsulation
+
+Encapsulation adalah teknik pemrograman yang digunakan untuk menyembunyikan data dan perilaku dari objek. Encapsulation dilakukan dengan menggunakan method getter/setter.
+
+Manfaat Encapsulation
+
+Encapsulation memiliki beberapa manfaat, antara lain:
+
+* Meningkatkan keamanan: Encapsulation dapat membantu melindungi data dan perilaku objek dari akses yang tidak sah.
+* Meningkatkan kejelasan kode: Encapsulation dapat membuat kode lebih mudah dibaca dan dipahami.
+* Meningkatkan fleksibilitas: Encapsulation dapat membuat kode lebih fleksibel untuk diperluas.
+
+### Latihan Soal
+
+Berikut adalah beberapa latihan soal untuk bab 5 Pemrograman Berbasis Objek:
+
+1. Buatlah class `Book` dengan atribut `title`, `author`, dan `pages`.
+2. Tambahkan method `get_title()`, `get_author()`, `get_pages()`, `set_title()`, `set_author()`, dan `set_pages()` ke dalam class `Book`.
+3. Buatlah objek `book1` dari class `Book` dan isi nilai atributnya.
+4. Membaca nilai atribut `title`, `author`, dan `pages` dari objek `book1`.
+5. Ubah nilai atribut `title` dan `pages` dari objek `book1`.
+6. Membaca nilai atribut `title` dan `pages` dari objek `book1`.
