@@ -300,3 +300,234 @@ Berikut adalah beberapa latihan soal untuk bab 5 Pemrograman Berbasis Objek:
 4. Membaca nilai atribut `title`, `author`, dan `pages` dari objek `book1`.
 5. Ubah nilai atribut `title` dan `pages` dari objek `book1`.
 6. Membaca nilai atribut `title` dan `pages` dari objek `book1`.
+
+### Tipe Data List
+
+List adalah suatu jenis atau tipe data yang digunakan untuk menghimpun kumpulan data, atau data yang berjumlah lebih dari satu.
+
+### 4 Tipe Data Koleksi pada Python
+
+Pada Python, terdapat 4 tipe data koleksi, yaitu:
+
+* List adalah tipe data urutan yang dapat menyimpan berbagai tipe data.
+* Tuple adalah tipe data urutan yang tidak dapat diubah.
+* Set adalah tipe data kumpulan yang tidak memiliki elemen duplikat.
+* Dictionary adalah tipe data kumpulan yang memiliki pasangan kunci-nilai.
+
+### Deklarasi List
+
+List dapat dideklarasikan dengan menggunakan kurung siku `[]`. Elemen-elemen dalam list dipisahkan dengan tanda koma `,`.
+
+```python
+# Deklarasi list dengan tipe data integer
+angka = [1, 2, 3, 4, 5]
+
+# Deklarasi list dengan tipe data string
+nama = ["Andi", "Budi", "Cici"]
+
+# Deklarasi list dengan tipe data campuran
+campuran = [1, "Andi", True, [1, 2, 3]]
+```
+
+### Menampilkan List
+
+List dapat ditampilkan dengan menggunakan fungsi `print()`.
+
+```python
+print(angka)
+```
+
+Output:
+
+`[1, 2, 3, 4, 5]`
+
+### Slicing List
+
+Slicing digunakan untuk mengambil sebagian elemen dari list. Slicing menggunakan notasi `[start:end]`, di mana:
+
+* start adalah indeks awal elemen yang akan diambil.
+* end adalah indeks akhir elemen yang akan diambil.
+
+Jika `end` tidak ditentukan, maka slicing akan mengambil elemen hingga elemen terakhir.
+
+```python
+angka = [1, 2, 3, 4, 5]
+
+# Mengambil elemen pertama dan kedua
+print(angka[:2])
+
+# Mengambil elemen ketiga dan keempat
+print(angka[2:4])
+
+# Mengambil semua elemen
+print(angka[:])
+```
+
+Output:
+
+```
+[1, 2]
+[3, 4]
+[1, 2, 3, 4, 5]
+```
+
+### Mengubah Data di Dalam List
+
+Data di dalam list dapat diubah dengan menggunakan operator assignment `=`.
+
+```python
+angka = [1, 2, 3, 4, 5]
+
+# Mengubah elemen pertama menjadi 10
+angka[0] = 10
+
+# Mengubah elemen kedua menjadi "Andi"
+angka[1] = "Andi"
+
+print(angka)
+```
+
+Output:
+
+`[10, "Andi", 3, 4, 5]`
+
+### Menambah Item ke Dalam List
+
+Item dapat ditambahkan ke dalam list dengan menggunakan metode `append()`.
+
+```python
+angka = [1, 2, 3, 4, 5]
+
+# Menambahkan elemen 6
+angka.append(6)
+
+print(angka)
+```
+
+Output:
+
+`[1, 2, 3, 4, 5, 6]`
+
+Item juga dapat ditambahkan ke dalam list dengan menggunakan metode `insert()`. Metode `insert()` mengambil dua parameter, yaitu indeks dan elemen yang akan ditambahkan.
+
+```python
+angka = [1, 2, 3, 4, 5]
+
+# Menambahkan elemen 6 di indeks ke-2
+angka.insert(2, 6)
+
+print(angka)
+```
+
+Output:
+
+`[1, 2, 6, 3, 4, 5]`
+
+### Menghapus Item dari List
+
+Item dapat dihapus dari list dengan menggunakan metode `pop()`. Metode `pop()` mengembalikan elemen yang dihapus.
+
+```python
+angka = [1, 2, 3, 4, 5]
+
+# Menghapus elemen terakhir
+angka.pop()
+
+print(angka)
+
+# Menghapus elemen di indeks ke-2
+angka.pop(2)
+
+print(angka)
+```
+
+Output:
+
+```
+[1, 2, 3, 4]
+[1, 2, 4]
+```
+
+Item juga dapat dihapus dari list dengan menggunakan metode `remove()`. Metode `remove()` mengambil satu parameter, yaitu elemen yang akan dihapus.
+
+```python
+angka = [1, 2, 3, 4, 5]
+
+# Menghapus elemen 3
+angka.remove(3)
+
+print(angka)
+```
+
+Output:
+
+`[1, 2, 4, 5]`
+
+### Menyatukan List
+
+List dapat digabungkan dengan menggunakan operator `+`.
+
+```python
+angka1 = [1, 2, 3]
+angka2 = [4, 5, 6]
+
+# Menggabungkan dua list
+angka = angka1 + angka2
+
+print(angka)
+```
+
+Output:
+
+`[1, 2, 3, 4, 5, 6]`
+
+### Mengurutkan Data
+
+List dapat diurutkan dengan menggunakan metode `sort()`. Metode `sort()` mengurutkan list secara ascending (dari kecil ke besar).
+
+```python
+angka = [5, 2, 1, 3, 4]
+
+# Mengurutkan list
+angka.sort()
+
+print(angka)
+```
+
+Output:
+
+`[1, 2, 3, 4, 5]`
+
+List juga dapat diurutkan secara descending (dari besar ke kecil) dengan menggunakan metode `sort()` dan parameter `reverse=True`.
+
+```python
+angka = [5, 2, 1, 3, 4]
+
+# Mengurutkan list secara descending
+angka.sort(reverse=True)
+
+print(angka)
+```
+
+Output:
+
+`[5, 4, 3, 2, 1]`
+
+### Fungsi dalam List
+
+Python menyediakan beberapa fungsi yang dapat digunakan untuk bekerja dengan list, antara lain:
+
+len(): Mengembalikan panjang list
+min(): Mengembalikan elemen terkecil dari list
+max(): Mengembalikan elemen terbesar dari list
+sum(): Mengembalikan jumlah semua elemen dari list
+in: Memeriksa apakah elemen tertentu ada di dalam list
+not in: Memeriksa apakah elemen tertentu tidak ada di dalam list
+
+### Latihan Soal
+
+1. Buatlah program untuk membuat list yang berisi nama-nama buah.
+2. Tambahkan elemen "anggur" ke dalam list tersebut.
+3. Hapus elemen "apel" dari list tersebut.
+4. Urutkan list tersebut secara ascending.
+5. Tampilkan list tersebut.
