@@ -517,12 +517,17 @@ Output:
 
 Python menyediakan beberapa fungsi yang dapat digunakan untuk bekerja dengan list, antara lain:
 
-len(): Mengembalikan panjang list
-min(): Mengembalikan elemen terkecil dari list
-max(): Mengembalikan elemen terbesar dari list
-sum(): Mengembalikan jumlah semua elemen dari list
-in: Memeriksa apakah elemen tertentu ada di dalam list
-not in: Memeriksa apakah elemen tertentu tidak ada di dalam list
+`len()`: Mengembalikan panjang list
+
+`min()`: Mengembalikan elemen terkecil dari list
+
+`max()`: Mengembalikan elemen terbesar dari list
+
+`sum()`: Mengembalikan jumlah semua elemen dari list
+
+`in`: Memeriksa apakah elemen tertentu ada di dalam list
+
+`not in`: Memeriksa apakah elemen tertentu tidak ada di dalam list
 
 ### Latihan Soal
 
