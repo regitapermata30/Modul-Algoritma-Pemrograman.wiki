@@ -536,3 +536,75 @@ Python menyediakan beberapa fungsi yang dapat digunakan untuk bekerja dengan lis
 3. Hapus elemen "apel" dari list tersebut.
 4. Urutkan list tersebut secara ascending.
 5. Tampilkan list tersebut.
+
+### Pengertian Error
+
+Error adalah kesalahan yang terjadi pada program yang menyebabkan program tidak dapat berjalan dengan semestinya. Error biasanya disebabkan oleh kesalahan sintaks atau logika program.
+
+```python
+# Ini adalah kode yang menyebabkan error
+1 / 0
+```
+Kode ini akan menghasilkan error `ZeroDivisionError`. Error ini terjadi karena kita mencoba membagi dengan 0.
+
+### Pengertian Exception
+
+Exception adalah jenis error yang lebih khusus. Exception biasanya disebabkan oleh kondisi yang tidak terduga, seperti kesalahan input dari pengguna atau kegagalan akses ke sumber daya.
+
+```python
+# Ini adalah kode yang menghasilkan exception
+angka = input("Masukkan bilangan bulat: ")
+angka = int(angka)
+```
+Kode ini akan menghasilkan exception `ValueError`. Error ini terjadi karena input pengguna bukan bilangan bulat.
+
+### Menerapkan Exception untuk Mengatasi Error pada Program
+
+Untuk mengatasi error pada program, kita dapat menggunakan exception handling. Exception handling memungkinkan kita untuk menangkap dan menangani error yang terjadi pada program.
+
+### Catching Exception
+
+Untuk menangkap exception, kita dapat menggunakan blok `try` dan `except`. Blok `try` akan menjalankan kode yang kemungkinan dapat menyebabkan error. Jika terjadi error, maka kode dalam blok `except` akan dijalankan.
+
+```python
+try:
+    # Ini adalah kode yang kemungkinan dapat menyebabkan error
+    angka = input("Masukkan bilangan bulat: ")
+    angka = int(angka)
+except ValueError:
+    # Ini adalah kode yang akan dijalankan jika terjadi error
+    print("Input harus berupa bilangan bulat")
+
+# Output
+Masukkan bilangan bulat: "abc"
+Input harus berupa bilangan bulat
+```
+Kode ini akan menampilkan pesan kesalahan jika input pengguna bukan bilangan bulat.
+
+### Raising Exception
+
+Kita juga dapat membuat exception sendiri dengan menggunakan keyword `raise`. Keyword `raise` digunakan untuk melempar exception ke program.
+
+```python
+def hitung(angka):
+    if angka < 0:
+        # Lempar exception
+        raise ValueError("Angka tidak boleh negatif")
+
+try:
+    hitung(-1)
+except ValueError as e:
+    print(e)
+
+# Output
+Angka tidak boleh negatif
+```
+Kode ini akan melempar exception `ValueError` jika input pengguna kurang dari 0.
+
+### Latihan Soal
+
+Berikut adalah beberapa latihan soal untuk menguji pemahaman Anda tentang materi error handling di Python:
+
+1. Buatlah program yang menerima input dari pengguna berupa bilangan bulat. Jika input pengguna bukan bilangan bulat, maka program harus menampilkan pesan kesalahan.
+2. Buatlah program yang membaca file teks. Jika file teks tidak ada, maka program harus menampilkan pesan kesalahan.
+3. Buatlah program yang mencoba mengakses database. Jika database tidak ada, maka program harus menampilkan pesan kesalahan.
